@@ -1,7 +1,7 @@
 #ifndef _STEP_H
 #define _STEP_H
 
-const char *op_names[8];
+extern const char *op_names[8];
 
 typedef enum op_e {
   OP_NULL,
